@@ -1,5 +1,21 @@
 [
   {
+    "title": "Listening Expedition · B1",
+    "desc": "40 заданий на аудирование, HeadTTS, повтор и регулировка скорости",
+    "file": "listening-expedition-b1",
+    "cats": [
+      "listen"
+    ],
+    "level": "B1",
+    "date": "2026-12-14",
+    "tags": [
+      "Listening",
+      "HeadTTS",
+      "B1"
+    ],
+    "thumb": "games/thumbs/listening-expedition-b1.svg"
+  },
+  {
     "title": "Little Mysteries · Spotlight 9 Module 3",
     "desc": "Две загадочные истории, чтение с озвучкой, словарные карточки, практика и итоговый тест из 14 вопросов",
     "file": "little-mysteries-spotlight9",
